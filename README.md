@@ -56,8 +56,8 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/skz_rayan23/rayina-voice-bot.git
-   cd rayina-voice-bot
+   git clone https://github.com/rayanelhabib/BOT-One-tap-discord.git
+   cd BOT-One-tap-discord
    ```
 
 2. **Install dependencies**
@@ -244,7 +244,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 - **Discord Server**: [Join our support server](https://discord.gg/YOUR_SERVER)
-- **Issues**: [Report bugs or request features](https://github.com/skz_rayan23/rayina-voice-bot/issues)
+- **Issues**: [Report bugs or request features](https://github.com/rayanelhabib/BOT-One-tap-discord/issues)
 - **Documentation**: Check the help command in Discord
 
 ---

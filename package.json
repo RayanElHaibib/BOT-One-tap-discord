@@ -26,12 +26,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/skz_rayan23/rayina-voice-bot.git"
+    "url": "https://github.com/rayanelhabib/BOT-One-tap-discord.git"
   },
   "bugs": {
-    "url": "https://github.com/skz_rayan23/rayina-voice-bot/issues"
+    "url": "https://github.com/rayanelhabib/BOT-One-tap-discord/issues"
   },
-  "homepage": "https://github.com/skz_rayan23/rayina-voice-bot#readme",
+  "homepage": "https://github.com/rayanelhabib/BOT-One-tap-discord#readme",
   "dependencies": {
     "discord.js": "^14.14.1",
     "dotenv": "^16.3.1",
