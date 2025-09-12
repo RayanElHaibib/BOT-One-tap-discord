@@ -243,7 +243,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Discord Server**: [Join our support server](https://discord.gg/YOUR_SERVER)
+- **Discord Server**: [Join our support server](https://discord.gg/wyWGcKWssQ)
 - **Issues**: [Report bugs or request features](https://github.com/rayanelhabib/BOT-One-tap-discord/issues)
 - **Documentation**: Check the help command in Discord
 
