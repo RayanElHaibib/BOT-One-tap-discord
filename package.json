@@ -1,0 +1,46 @@
+{
+  "name": "rayina-voice-bot",
+  "version": "1.0.0",
+  "description": "A powerful Discord bot for managing temporary voice channels with advanced features",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "nodemon src/bot.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "voice",
+    "channels",
+    "temporary",
+    "management",
+    "discord.js",
+    "redis"
+  ],
+  "author": {
+    "name": "Rayan el Ahbib",
+    "username": "skz_rayan23",
+    "email": "rayan@example.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skz_rayan23/rayina-voice-bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/skz_rayan23/rayina-voice-bot/issues"
+  },
+  "homepage": "https://github.com/skz_rayan23/rayina-voice-bot#readme",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1",
+    "redis": "^4.6.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
